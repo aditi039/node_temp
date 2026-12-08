@@ -12,3 +12,5 @@
 //manual approach - create package.json in the root, create properties etc
 //npm init (step by step, press enter to skip)
 //npm init -y (everything default)
+
+//event loop - the event loop is what allows node.js to oerform non-blocking I/O operations - despite the fact that JS is single-threaded-  by offloading operations to the system kernel whenever possible. 
